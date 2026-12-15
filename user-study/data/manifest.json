@@ -1,24 +1,52 @@
 [
   {
-    "id": "submission-01",
-    "label": "Submission 01",
-    "features": 14,
-    "groups": 2,
-    "file": "data/submission-01.json"
+    "id": "submission-11",
+    "label": "Submission 11",
+    "features": 70,
+    "groups": 4,
+    "file": "data/submission-11.json"
   },
   {
-    "id": "submission-02",
-    "label": "Submission 02",
-    "features": 37,
-    "groups": 3,
-    "file": "data/submission-02.json"
+    "id": "submission-12",
+    "label": "Submission 12",
+    "features": 44,
+    "groups": 6,
+    "file": "data/submission-12.json"
   },
   {
-    "id": "submission-03",
-    "label": "Submission 03",
-    "features": 43,
+    "id": "submission-15",
+    "label": "Submission 15",
+    "features": 51,
+    "groups": 4,
+    "file": "data/submission-15.json"
+  },
+  {
+    "id": "submission-06",
+    "label": "Submission 06",
+    "features": 47,
     "groups": 3,
-    "file": "data/submission-03.json"
+    "file": "data/submission-06.json"
+  },
+  {
+    "id": "submission-14",
+    "label": "Submission 14",
+    "features": 61,
+    "groups": 5,
+    "file": "data/submission-14.json"
+  },
+  {
+    "id": "submission-09",
+    "label": "Submission 09",
+    "features": 57,
+    "groups": 5,
+    "file": "data/submission-09.json"
+  },
+  {
+    "id": "submission-16",
+    "label": "Submission 16",
+    "features": 51,
+    "groups": 5,
+    "file": "data/submission-16.json"
   },
   {
     "id": "submission-04",
@@ -35,32 +63,11 @@
     "file": "data/submission-05.json"
   },
   {
-    "id": "submission-06",
-    "label": "Submission 06",
-    "features": 47,
+    "id": "submission-02",
+    "label": "Submission 02",
+    "features": 37,
     "groups": 3,
-    "file": "data/submission-06.json"
-  },
-  {
-    "id": "submission-07",
-    "label": "Submission 07",
-    "features": 14,
-    "groups": 2,
-    "file": "data/submission-07.json"
-  },
-  {
-    "id": "submission-08",
-    "label": "Submission 08",
-    "features": 29,
-    "groups": 2,
-    "file": "data/submission-08.json"
-  },
-  {
-    "id": "submission-09",
-    "label": "Submission 09",
-    "features": 57,
-    "groups": 5,
-    "file": "data/submission-09.json"
+    "file": "data/submission-02.json"
   },
   {
     "id": "submission-10",
@@ -70,18 +77,25 @@
     "file": "data/submission-10.json"
   },
   {
-    "id": "submission-11",
-    "label": "Submission 11",
-    "features": 70,
-    "groups": 4,
-    "file": "data/submission-11.json"
+    "id": "submission-08",
+    "label": "Submission 08",
+    "features": 29,
+    "groups": 2,
+    "file": "data/submission-08.json"
   },
   {
-    "id": "submission-12",
-    "label": "Submission 12",
-    "features": 44,
-    "groups": 6,
-    "file": "data/submission-12.json"
+    "id": "submission-01",
+    "label": "Submission 01",
+    "features": 14,
+    "groups": 2,
+    "file": "data/submission-01.json"
+  },
+  {
+    "id": "submission-07",
+    "label": "Submission 07",
+    "features": 14,
+    "groups": 2,
+    "file": "data/submission-07.json"
   },
   {
     "id": "submission-13",
@@ -91,24 +105,10 @@
     "file": "data/submission-13.json"
   },
   {
-    "id": "submission-14",
-    "label": "Submission 14",
-    "features": 61,
-    "groups": 5,
-    "file": "data/submission-14.json"
-  },
-  {
-    "id": "submission-15",
-    "label": "Submission 15",
-    "features": 51,
-    "groups": 4,
-    "file": "data/submission-15.json"
-  },
-  {
-    "id": "submission-16",
-    "label": "Submission 16",
-    "features": 51,
-    "groups": 5,
-    "file": "data/submission-16.json"
+    "id": "submission-03",
+    "label": "Submission 03",
+    "features": 43,
+    "groups": 3,
+    "file": "data/submission-03.json"
   }
 ]
