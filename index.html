@@ -17,6 +17,7 @@
       <h1>SCALE<span>Understanding LLM Mechanism<br>through Scalable Circuit Analysis</span></h1>
       <div class="actions">
         <a class="button primary" href="https://king-prawn-app-eoefo.ondigitalocean.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="#user-study">User study <span aria-hidden="true">↓</span></a>
         <a class="button secondary" href="#user-guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6l2 2 2-2h6v16h-6l-2 1-2-1H4zM12 6v15"/></svg>Video guide</a>
       </div>
     </header>
@@ -62,6 +63,16 @@
       <h3>3. Compare an intervention with the baseline</h3>
       <p>In the illustrated steering experiment, a negative adjustment of −4.3 is applied to the Basketball semantic group at the token <em>“Jordan.”</em> The steered completion changes to <em>“golf”</em>, while the baseline remains <em>“basketball.”</em> This output change offers evidence to investigate the selected features’ role; it does not by itself establish a complete explanation of the model’s behavior.</p>
       <figure style="margin:24px 0"><img src="steering.png" alt="Steering experiment showing a minus 4.3 adjustment at Jordan and golf versus basketball completions." loading="lazy" style="width:100%;height:auto"><figcaption>Baseline and steered outputs make the intervention’s observed effect explicit.</figcaption></figure>
+    </section>
+
+    <section class="user-study wide" id="user-study" aria-labelledby="study-title">
+      <div class="section-intro"><div class="eyebrow">USER STUDY</div><h2 id="study-title">One question. Sixteen constructed circuits.</h2><p>Explore the circuits participants created with SCALE.</p></div>
+      <div class="study-context">
+        <div><span class="study-kicker">THE TASK</span><h3>How does Dallas lead to Austin?</h3><p>Participants used SCALE to progressively construct a circuit for the prompt <em>“Fact: the capital of the state containing Dallas is”</em>, examining semantic groups, their relations, and the underlying features.</p></div>
+        <div><span class="study-kicker">EXPLORE THE SUBMISSIONS</span><h3>See each participant’s selection.</h3><p>Switch between 16 saved submissions below. Select a semantic group to inspect its features, change the layout, or zoom into the constructed circuit. Each submission is shown separately, including identical selections.</p></div>
+      </div>
+      <div class="study-embed"><iframe src="user-study/" title="SCALE interactive viewer of 16 participant-constructed circuits" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+      <p class="study-caption">Rendered with SCALE’s circuit visualization. Submission numbers identify the saved circuits on this page. <a href="user-study/" target="_blank" rel="noopener noreferrer">Open the full viewer ↗</a></p>
     </section>
 
     <section class="video-guide wide" id="user-guide" aria-labelledby="video-title">

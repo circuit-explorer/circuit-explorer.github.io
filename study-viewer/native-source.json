@@ -1,0 +1,29 @@
+{
+  "source_repository": "https://github.com/ChengFR/circuit",
+  "source_commit": "dcbb8b0d7d539293aaae22744d9564b075821b2f",
+  "renderer": "ClusterGraph; unchanged source snapshot",
+  "files": {
+    "components/ClusterGraph.tsx": "390612a28526fec8a8a026a8a86ae4bd5ff2f505e1cb495a62b389202b904080",
+    "components/ErrorBoundary.tsx": "f789c0dceafc072c90ea7a11edf80e562193a66a70e4e608562547075af57776",
+    "components/cluster-graph/data.ts": "86c59ca27e55703087f853b6a0a5c3377637a54c4b74080288bff08985e69740",
+    "components/cluster-graph/elements.tsx": "2fdf52ecae9dce233a9b282b8e9018b3327b00eef3387ab25c2dd857dbd1b897",
+    "components/cluster-graph/layout.ts": "316d185883c76b30b4389a4f8046458d7ea49296533a50af0397ce93403fbaf0",
+    "components/cluster-graph/sankey-links.tsx": "e78ca4a2bca67a4c19c37998d34c11a90149c2cb5692ada7896d822035f29a3b",
+    "components/cluster-graph/top-links-utils.ts": "998f1de640395e9e4c48fe1a9c8456b80bb8df67d9186375554302a00bc4e219",
+    "components/cluster-graph/top-links.tsx": "83124e67da31495ea69f8fe05ce329890eb373bc3d76c96c2d20452ce1e88883",
+    "lib/circuitGraph.ts": "0129e6de86629e9fc423206fc0ae2f5016b8b9529bcfb09c0c7bf0dfdabac254",
+    "lib/filters.ts": "b0394b86bebb3d898c5d811d545ddffdd15ab8539076274d941a0ab28f5c1ec9",
+    "lib/utils.ts": "56b478c15fd824a5932f2f7f274f407459c7332d077f74cb77b20f0caa837505",
+    "state/circuitExplorer/actions.ts": "dd03fe85fc9a35cec32d83da7e29a709cc99ed2d8c890543876b2480c566fd60",
+    "state/circuitExplorer/state.ts": "edb6b0bec7cc3d5d55aa5078c39c55248e0120d709f194102abbb7523da00745",
+    "state/circuitExplorer/store.ts": "24f712bb1eddf2007231aca4c6166250cdb198b58b7ad4084789cb3833d55938",
+    "theme.ts": "650183d1d3db01299a86666c1292eb27c54b7d3fbf6dd5aa79e5b758f96efbd9",
+    "types/category.ts": "9ed0171bfd957252c3a28bfbd9a93ff09a5e27ecef7b18e9478dee1b8468cd6f",
+    "types/feature.ts": "1876c475387471e6e2a00f7cc9c658bd57c11af21edced04b90ac3f34674a469",
+    "types/graph.ts": "8b5a1eb5fda0755d99d32be4b6e3115893b557a839ab406593c884629657198e",
+    "types/index.ts": "228a95c8d3346376af593a46adf84b9f8d02f5352d1b7d93efc18da16158dbee"
+  },
+  "submissions": 16,
+  "counting": "Each submission is retained separately, including identical selections.",
+  "data": "Graph content and selection state retained; identifying provenance and classification metadata omitted."
+}
