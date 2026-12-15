@@ -1,0 +1,3 @@
+
+# Preserve upstream whitespace in the unchanged native type barrel.
+study-viewer/src/types/index.ts whitespace=-blank-at-eol
