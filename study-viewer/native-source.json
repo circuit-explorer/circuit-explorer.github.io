@@ -1,5 +1,4 @@
 {
-  "source_repository": "https://github.com/ChengFR/circuit",
   "source_commit": "dcbb8b0d7d539293aaae22744d9564b075821b2f",
   "renderer": "ClusterGraph; unchanged source snapshot",
   "files": {
@@ -25,5 +24,6 @@
   },
   "submissions": 16,
   "counting": "Each submission is retained separately, including identical selections.",
-  "data": "Graph content and selection state retained; identifying provenance and classification metadata omitted."
+  "data": "Graph content and selection state retained; identifying provenance and classification metadata omitted.",
+  "source_component": "SCALE native circuit renderer"
 }
