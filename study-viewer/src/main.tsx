@@ -8,7 +8,7 @@ import './study.css'
 
 type Entry={id:string;label:string;features:number;groups:number;file:string}
 type Saved={graph:GraphData;graphNodeIdsByCluster:Record<string,string[]>;selectedOutputNodeIds:string[];filters:Record<string,number>}
-const initialId=new URLSearchParams(location.search).get('submission')||'submission-01'
+const initialId=new URLSearchParams(location.search).get('submission')||''
 function description(n:GraphNode){const d=(n as GraphNode & {description?:unknown}).description;return typeof d==='string'?d:typeof d==='object'&&d&&'description'in d?String(d.description):String(n.clerp||'No description available')}
 function namesFor(categories:GraphData['categories']){const names=new Map<string,string>();function walk(c:any){names.set(c.id,c.name);for(const child of c.children||[])walk(child)}for(const c of categories||[])walk(c);return names}
 function App(){
